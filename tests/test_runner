@@ -1,0 +1,19 @@
+import unittest
+
+from src.main.java.com.company.adapters.FlashcardExportAdapter import FlashcardExportAdapter
+
+class TestFlashcardExportAdapter(unittest.TestCase):
+
+    def setUp(self):
+        self.adapter = FlashcardExportAdapter()
+
+    def test_export_to_csv(self):
+        # Add test cases for exporting flashcards to CSV
+        pass
+
+    def test_export_to_html(self):
+        # Add test cases for exporting flashcards to HTML
+        pass
+
+if __name__ == '__main__':
+    unittest.main()
